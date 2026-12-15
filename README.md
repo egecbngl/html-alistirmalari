@@ -4,7 +4,7 @@ Bu depo, Bilgisayar Mühendisliği 1. sınıf dersleri kapsamında temel **HTML5
 
 ## İçerik
 
-### 1. Semantik CV Sayfası Alıştırması
+### 1.CV Sayfası Alıştırması
 Harici veya satır içi herhangi bir CSS ya da JavaScript kullanılmadan, yalnızca saf HTML5 etiketleri ile hazırlanmış örnek özgeçmiş sayfası çalışması.
 
 * **Kullanılan Yapılar:**
