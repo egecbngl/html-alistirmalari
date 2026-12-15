@@ -1,24 +1,21 @@
 # html-alistirmalari
 Bilgisayar Mühendisliği 1. sınıf dersleri kapsamında hazırlanan temel HTML5 ve semantik yapı alıştırmaları.
-# Semantik HTML5 CV Alıştırması
+# HTML Alıştırmaları
 
-Bu depo, Bilgisayar Mühendisliği 1. sınıf dersleri kapsamında yalnızca **saf HTML5** ve semantik sayfa yapısı kullanılarak oluşturulmuş bir örnek özgeçmiş (CV) sayfası alıştırmasını içermektedir.
+Bu depo, Bilgisayar Mühendisliği 1. sınıf dersleri kapsamında temel **HTML5** ve semantik sayfa yapısını pekiştirmek amacıyla oluşturduğum uygulama çalışmalarını içermektedir.
 
-## Kullanılan Yapı ve Etiketler
+## İçerik
 
-Projede harici veya satır içi herhangi bir CSS ya da JavaScript kodu kullanılmadan, temel HTML5 yapısal etiketleri pratik edilmiştir:
+### 1. Semantik CV Sayfası Alıştırması
+Harici veya satır içi herhangi bir CSS ya da JavaScript kullanılmadan, yalnızca saf HTML5 etiketleri ile hazırlanmış örnek özgeçmiş sayfası çalışması.
 
-- **Sayfa İskeleti:** `<header>`, `<main>`, `<section>`, `<footer>`
-- **Metin ve Listeleme:** `<h1>`–`<h3>`, `<p>`, `<ul>`, `<li>`, `<em>`, `<strong>`
-- **Tablo Yapısı:** `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`
-- **Görsel ve Medya:** `<img>`, `<figure>`, `<figcaption>`
-- **İletişim ve Bağlantılar:** `<address>`, `<a>`
-
-## Dosya İçeriği
-
-- `index.html`: Özgeçmiş sayfasının ana HTML yapısı.
-- Görsel dosyaları (`vesikalık.jpg`, `buü.png`, sertifika ve sosyal medya ikonları).
+* **Kullanılan Yapılar:**
+  * **Sayfa İskeleti:** `<header>`, `<main>`, `<section>`, `<footer>`
+  * **Metin ve Listeleme:** `<h1>`–`<h3>`, `<p>`, `<ul>`, `<li>`, `<em>`, `<strong>`
+  * **Tablo Yapısı:** `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`
+  * **Görsel ve Medya:** `<img>`, `<figure>`, `<figcaption>`
+  * **İletişim ve Bağlantılar:** `<address>`, `<a>`
 
 ## Amaç
 
-Bu çalışma gerçek bir portfolyo sitesi olarak değil, derslerde işlenen semantik HTML etiketlerini ve sayfa hiyerarşisini pekiştirmek amacıyla hazırlanmıştır.
+Bu depodaki çalışmalar, derslerde işlenen temel web standartlarını ve semantik etiket hiyerarşisini pratik etmek amacıyla hazırlanmıştır.
