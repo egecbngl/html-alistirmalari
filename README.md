@@ -13,7 +13,23 @@ Harici veya satır içi herhangi bir CSS ya da JavaScript kullanılmadan, yalnı
   * **Tablo Yapısı:** `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`
   * **Görsel ve Medya:** `<img>`, `<figure>`, `<figcaption>`
   * **İletişim ve Bağlantılar:** `<address>`, `<a>`
+# 2.Telefon Ayırma Uygulaması
 
+Kullanıcıdan alınan isim ve telefon numarası verilerini, telefon numarasının **son iki hanesine göre** iki farklı gruba ayırıp ekrana listeleyen basit bir HTML ve JavaScript uygulamasıdır.
+
+## Özellikler
+
+- Belirlenen adet kadar isim ve telefon numarası girişi alır.
+- Her girişten sonra kullanıcıya devam etmek isteyip istemediğini sorar (`evet` / `hayır`).
+- Girilen tüm verileri ekranda listeler.
+- Telefon numaralarının son iki hanesini kontrol ederek:
+  - **50 ve üzeri** olanları ayrı bir listede,
+  - **49 ve altı** olanları ayrı bir listede gösterir.
+
+## Kullanılan Teknolojiler
+
+- HTML5
+- JavaScript (ES5)
 ## Amaç
 
 Bu depodaki çalışmalar, derslerde işlenen temel web standartlarını ve semantik etiket hiyerarşisini pratik etmek amacıyla hazırlanmıştır.
