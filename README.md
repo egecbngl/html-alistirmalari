@@ -26,8 +26,18 @@ Kullanıcıdan alınan isim ve telefon numarası verilerini, telefon numarasın�
   - Telefon numaralarının son iki hanesini kontrol ederek:
     - **50 ve üzeri** olanları ayrı bir listede,
     - **49 ve altı** olanları ayrı bir listede gösterir.
-- **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+    - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
 
+### 3. Mükemmel Sayı Bulma Uygulaması
+
+Kullanıcıdan alınan sayıların **mükemmel sayı** olup olmadığını kontrol edip, mükemmel olanları ekrana yazdıran basit bir HTML ve JavaScript uygulamasıdır.
+
+- **Özellikler:**
+  - Kullanıcıdan kaç adet sayı girileceğini (`elemanSayisi`) alır ve sayıları bir dizide (`Array`) saklar.
+  - Her sayının kendisi hariç pozitif tam bölenlerini bulup toplar.
+  - Bölenlerin toplamı sayının kendisine eşitse, ekrana mükemmel sayı olduğunu yazdırır *(ör. 6, 28, 496)*.
+  - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+    
 ## Amaç
 
 Derslerde öğrendiğim web standartlarını, HTML etiketlerinin hiyerarşisini ve temel programlama mantığını denemek için yaptığım çalışmalar burada.
