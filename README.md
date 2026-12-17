@@ -37,7 +37,17 @@ Kullanıcıdan alınan sayıların **mükemmel sayı** olup olmadığını kontr
   - Her sayının kendisi hariç pozitif tam bölenlerini bulup toplar.
   - Bölenlerin toplamı sayının kendisine eşitse, ekrana mükemmel sayı olduğunu yazdırır *(ör. 6, 28, 496)*.
   - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
-    
+
+### 4. Dizi Sıralama ve Toplam Hesaplama Uygulaması
+
+Kullanıcıdan alınan sayıları bir dizide saklayarak **elemanların toplamını hesaplayan** ve diziyi **büyükten küçüğe** sıralayıp ekrana yazdıran basit bir HTML ve JavaScript uygulamasıdır.
+
+- **Özellikler:**
+  - Kullanıcıdan kaç adet sayı girileceğini (`elemanSayisi`) alır ve değerleri bir dizide (`Array`) toplar.
+  - Girilen tüm sayıların toplamını hesaplar ve dizinin sıralanmamış ilk halini ekrana yazdırır.
+  - İç içe `for` döngüsü ve geçici değişken (`temp`) kullanarak diziyi büyükten küçüğe doğru sıralayıp güncel halini listeler.
+  - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+  
 ## Amaç
 
 Derslerde öğrendiğim web standartlarını, HTML etiketlerinin hiyerarşisini ve temel programlama mantığını denemek için yaptığım çalışmalar burada.
