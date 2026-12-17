@@ -30,4 +30,4 @@ Kullanıcıdan alınan isim ve telefon numarası verilerini, telefon numarasın�
 
 ## Amaç
 
-Bu depodaki çalışmalar, derslerde işlenen temel web standartlarını, semantik etiket hiyerarşisini ve temel programlama mantığını pratik etmek amacıyla hazırlanmıştır.
+Derslerde öğrendiğim web standartlarını, HTML etiketlerinin hiyerarşisini ve temel programlama mantığını denemek için yaptığım çalışmalar burada.
