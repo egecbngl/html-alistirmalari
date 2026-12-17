@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    var sayilar = new Array();
+    var i, j;
+    var elemanSayisi = parseInt(prompt("Eleman sayisi giriniz"));
+
+    for(i = 0; i < elemanSayisi; i++)
+    {
+        var toplam = 0;
+        sayilar[i] = parseInt(prompt((i + 1) + ". eleman sayisini giriniz"));
+
+        for(j = 1; j < sayilar[i]; j++)
+        {
+            if(sayilar[i] % j == 0)
+            {
+                toplam += j;
+            }
+        }
+
+        if(sayilar[i] == toplam) 
+        {
+            document.write(sayilar[i] + " mükemmel bir sayidir <br>");
+        }
+    }
+</script>
+</body>
+</html>
