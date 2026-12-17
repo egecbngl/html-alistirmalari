@@ -13,7 +13,7 @@ Harici veya satır içi herhangi bir CSS ya da JavaScript kullanılmadan, yalnı
   * **Tablo Yapısı:** `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`
   * **Görsel ve Medya:** `<img>`, `<figure>`, `<figcaption>`
   * **İletişim ve Bağlantılar:** `<address>`, `<a>`
-# 2.Telefon Ayırma Uygulaması
+### 2.Telefon Ayırma Uygulaması
 
 Kullanıcıdan alınan isim ve telefon numarası verilerini, telefon numarasının **son iki hanesine göre** iki farklı gruba ayırıp ekrana listeleyen basit bir HTML ve JavaScript uygulamasıdır.
 
