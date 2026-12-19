@@ -26,7 +26,7 @@ Kullanıcıdan alınan isim ve telefon numarası verilerini, telefon numarasın�
   - Telefon numaralarının son iki hanesini kontrol ederek:
     - **50 ve üzeri** olanları ayrı bir listede,
     - **49 ve altı** olanları ayrı bir listede gösterir.
-    - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+- **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
 
 ### 3. Mükemmel Sayı Bulma Uygulaması
 
@@ -36,7 +36,7 @@ Kullanıcıdan alınan sayıların **mükemmel sayı** olup olmadığını kontr
   - Kullanıcıdan kaç adet sayı girileceğini (`elemanSayisi`) alır ve sayıları bir dizide (`Array`) saklar.
   - Her sayının kendisi hariç pozitif tam bölenlerini bulup toplar.
   - Bölenlerin toplamı sayının kendisine eşitse, ekrana mükemmel sayı olduğunu yazdırır *(ör. 6, 28, 496)*.
-  - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+- **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
 
 ### 4. Dizi Sıralama ve Toplam Hesaplama Uygulaması
 
@@ -46,8 +46,22 @@ Kullanıcıdan alınan sayıları bir dizide saklayarak **elemanların toplamın
   - Kullanıcıdan kaç adet sayı girileceğini (`elemanSayisi`) alır ve değerleri bir dizide (`Array`) toplar.
   - Girilen tüm sayıların toplamını hesaplar ve dizinin sıralanmamış ilk halini ekrana yazdırır.
   - İç içe `for` döngüsü ve geçici değişken (`temp`) kullanarak diziyi büyükten küçüğe doğru sıralayıp güncel halini listeler.
-  - **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
-  
+- **Kullanılan Teknolojiler:** HTML5, JavaScript (ES5)
+
+### 5. T.C. Kimlik Numarası Doğrulama
+
+JavaScript kullanılarak girilen bir **T.C. Kimlik Numarası**'nın resmi algoritma kurallarına uygun olup olmadığını kontrol eden basit bir web uygulamasıdır.
+
+- **Özellikler ve Doğrulama Kuralları:**
+  - Girdi (`prompt()`) boş olamaz.
+  - Toplam **11 haneden** oluşmalıdır.
+  - İlk hane **0** olamaz.
+  - Tüm karakterler rakamlardan (`0`–`9`) oluşmalıdır.
+  - **10. Hane Kuralı:** 1, 3, 5, 7 ve 9. hanelerin toplamının 7 katından; 2, 4, 6 ve 8. hanelerin toplamı çıkarıldığında elde edilen sonucun 10'a bölümünden kalan 10. haneyi vermelidir. *(Negatif mod olasılığına karşı `((... % 10) + 10) % 10` formülü kullanılmıştır.)*
+  - **11. Hane Kuralı:** İlk 10 hanenin toplamının 10'a bölümünden kalan 11. haneyi vermelidir.
+  - Sonuç kullanıcıya `alert()` penceresi ile bildirilir.
+- **Kullanılan Teknolojiler:** HTML5, JavaScript (`function`, `for`, `if/else`, `parseInt`, `prompt`, `alert`)
+
 ## Amaç
 
 Derslerde öğrendiğim web standartlarını, HTML etiketlerinin hiyerarşisini ve temel programlama mantığını denemek için yaptığım çalışmalar burada.
