@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function tcKimlikNoKontrol(tcNO)
+{
+    if(!tcNO)
+        return false;
+
+    if(tcNO.length != 11)
+        return false;
+
+    if(tcNO[0] == 0)
+        return false;
+
+    for(var i = 0; i < 11; i++)
+    {
+        if(tcNO[i] < "0" || tcNO[i] > "9")
+            return false;
+    }
+
+    var tek = parseInt(tcNO[0]) + parseInt(tcNO[2]) + parseInt(tcNO[4]) + parseInt(tcNO[6]) + parseInt(tcNO[8]);
+    var cift = parseInt(tcNO[1]) + parseInt(tcNO[3]) + parseInt(tcNO[5]) + parseInt(tcNO[7]);
+
+    var onuncuHane = (((tek * 7 - cift) % 10) + 10) % 10;
+
+    if(tcNO[9] != onuncuHane)
+        return false;
+
+    var onbirinciHane = (tek + cift + onuncuHane) % 10;
+
+    if(tcNO[10] != onbirinciHane)
+        return false;
+
+    return true;
+}
+
+
+var tcKimlik = prompt("Tc Kimlik No giriniz:");
+
+if(tcKimlikNoKontrol(tcKimlik) == false)
+    alert("Hatalı giriş yaptınız");
+else
+    alert("TC Kimlik No geçerli");
+    </script>
+</body>
+</html>
