@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Hesaplayıcı</title>
+</head>
+
+<body>
+    <input type="number" id="vize">
+    <br>
+    <input type="number" id="final">
+    <br>
+    <button onclick=hesapla()>Hesapla</button>
+    <p id="sonuc">Sonuç</p>
+    <script>
+        function ortalamaHesapla(vize, final) {
+            return (vize * 40 + final * 60) / 100;
+        }
+        function notGecerliMi(metin) {
+            if (metin == "") {
+                return false
+            }
+            var not = Number(metin)
+            return not >= 0 && not <= 100;
+        }
+        function hesapla() {
+            var vizeMetni = document.getElementById("vize").value;
+            var finalMetni = document.getElementById("final").value;
+            var paragraf = document.getElementById("sonuc");
+
+            if (!notGecerliMi(vizeMetni) || !notGecerliMi(finalMetni)) {
+                alert("Lütfen iki nota da 0 ile 100 arasında bir değer girin.");
+                paragraf.textContent = "Sonuç";
+                return
+
+
+            }
+            var ortalama = ortalamaHesapla(Number(vizeMetni), Number(finalMetni));
+            var durum;
+            if (Number(finalMetni) < 50) {
+                durum = "Kaldı"
+            }
+            else if (ortalama >= 50) {
+                durum = "Geçti";
+            }
+            else {
+                durum = "Kaldı";
+            }
+            paragraf.textContent = ortalama + "-" + durum
+        }
+
+    </script>
+</body>
+
+</html>
