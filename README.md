@@ -60,8 +60,20 @@ JavaScript kullanılarak girilen bir **T.C. Kimlik Numarası**'nın resmi algori
   - **10. Hane Kuralı:** 1, 3, 5, 7 ve 9. hanelerin toplamının 7 katından; 2, 4, 6 ve 8. hanelerin toplamı çıkarıldığında elde edilen sonucun 10'a bölümünden kalan 10. haneyi vermelidir. *(Negatif mod olasılığına karşı `((... % 10) + 10) % 10` formülü kullanılmıştır.)*
   - **11. Hane Kuralı:** İlk 10 hanenin toplamının 10'a bölümünden kalan 11. haneyi vermelidir.
   - Sonuç kullanıcıya `alert()` penceresi ile bildirilir.
-- **Kullanılan Teknolojiler:** HTML5, JavaScript (`function`, `for`, `if/else`, `parseInt`, `prompt`, `alert`)
+  - **Kullanılan Teknolojiler:** HTML5, JavaScript (`function`, `for`, `if/else`, `parseInt`, `prompt`, `alert`)
+  
+### 6. Not Hesaplayıcı Uygulaması
 
+JavaScript kullanılarak girilen **vize** ve **final** notlarına göre dönem ortalamasını ve geçme/kalma durumunu hesaplayan basit bir web uygulamasıdır.
+
+- **Özellikler ve Hesaplama Kuralları:**
+  - `notGecerliMi()` fonksiyonu ile alanların boş bırakılmaması ve girilen notların **0 ile 100 arasında** olması kontrol edilir. Geçersiz girişlerde `alert()` ile kullanıcı uyarılır.
+  - `ortalamaHesapla()` fonksiyonu üzerinden **vizenin %40'ı** ve **finalin %60'ı** alınarak dönem ortalaması hesaplanır.
+  - Final notu **50'nin altındaysa** ortalamaya bakılmaksızın durum **Kaldı** olarak belirlenir.
+  - Final notu 50 ve üzerindeyse, ortalamanın **50 ve üzeri** olması durumunda **Geçti**, altında kalması durumunda **Kaldı** yazdırılır.
+  - Sonuç, sayfadaki `<p id="sonuc">` alanına `Ortalama-Durum` formatında yazdırılır.
+  - **Kullanılan Teknolojiler:** HTML5, JavaScript (DOM manipülasyonu, `getElementById`, `textContent`, `function`, `if/else`, `Number`)
+  
 ## Amaç
 
 Derslerde öğrendiğim web standartlarını, HTML etiketlerinin hiyerarşisini ve temel programlama mantığını denemek için yaptığım çalışmalar burada.
